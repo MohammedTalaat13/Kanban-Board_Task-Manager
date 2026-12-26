@@ -1,0 +1,23 @@
+{
+  "name": "12-kanban",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i src/css/input.css -o src/css/style.css",
+    "build:ts": "tsc -p tsconfig.json",
+    "build": "npm run build:css && npm run build:ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
